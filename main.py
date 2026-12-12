@@ -26,32 +26,41 @@ def pembagian(a, b):
     return a / b
 
 
+def input_angka(pesan):
+    while True:
+        try:
+            angka = float(input(pesan))
+            return angka
+        except ValueError:
+            print("Input tidak valid. Silakan masukkan angka.")
+
+
 def main():
     while True:
         tampilkan_menu()
         pilihan = input("Pilih menu (1-5): ")
 
         if pilihan == "1":
-            angka1 = float(input("Masukkan angka pertama: "))
-            angka2 = float(input("Masukkan angka kedua: "))
+            angka1 = input_angka("Masukkan angka pertama: ")
+            angka2 = input_angka("Masukkan angka kedua: ")
             hasil = penjumlahan(angka1, angka2)
             print(f"Hasil penjumlahan: {hasil}")
 
         elif pilihan == "2":
-            angka1 = float(input("Masukkan angka pertama: "))
-            angka2 = float(input("Masukkan angka kedua: "))
+            angka1 = input_angka("Masukkan angka pertama: ")
+            angka2 = input_angka("Masukkan angka kedua: ")
             hasil = pengurangan(angka1, angka2)
             print(f"Hasil pengurangan: {hasil}")
 
         elif pilihan == "3":
-            angka1 = float(input("Masukkan angka pertama: "))
-            angka2 = float(input("Masukkan angka kedua: "))
+            angka1 = input_angka("Masukkan angka pertama: ")
+            angka2 = input_angka("Masukkan angka kedua: ")
             hasil = perkalian(angka1, angka2)
             print(f"Hasil perkalian: {hasil}")
 
         elif pilihan == "4":
-            angka1 = float(input("Masukkan angka pertama: "))
-            angka2 = float(input("Masukkan angka kedua: "))
+            angka1 = input_angka("Masukkan angka pertama: ")
+            angka2 = input_angka("Masukkan angka kedua: ")
             hasil = pembagian(angka1, angka2)
             print(f"Hasil pembagian: {hasil}")
 
