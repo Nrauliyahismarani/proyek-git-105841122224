@@ -1,6 +1,6 @@
 
 def tampilkan_menu():
-    print("\n===== KALKULATOR PROFESIONAL =====")
+    print("\n===== KALKULATOR SAHABAT =====")
     print("1. Penjumlahan")
     print("2. Pengurangan")
     print("3. Perkalian")
