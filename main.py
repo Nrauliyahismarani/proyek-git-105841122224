@@ -16,6 +16,16 @@ def pengurangan(a, b):
     return a - b
 
 
+def perkalian(a, b):
+    return a * b
+
+
+def pembagian(a, b):
+    if b == 0:
+        return "Error: tidak bisa membagi dengan nol"
+    return a / b
+
+
 def main():
     while True:
         tampilkan_menu()
@@ -34,10 +44,16 @@ def main():
             print(f"Hasil pengurangan: {hasil}")
 
         elif pilihan == "3":
-            print("Menu perkalian dipilih.")
+            angka1 = float(input("Masukkan angka pertama: "))
+            angka2 = float(input("Masukkan angka kedua: "))
+            hasil = perkalian(angka1, angka2)
+            print(f"Hasil perkalian: {hasil}")
 
         elif pilihan == "4":
-            print("Menu pembagian dipilih.")
+            angka1 = float(input("Masukkan angka pertama: "))
+            angka2 = float(input("Masukkan angka kedua: "))
+            hasil = pembagian(angka1, angka2)
+            print(f"Hasil pembagian: {hasil}")
 
         elif pilihan == "5":
             print("Terima kasih telah menggunakan kalkulator.")
